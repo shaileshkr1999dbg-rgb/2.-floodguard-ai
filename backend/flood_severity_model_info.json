@@ -1,0 +1,48 @@
+{
+    "project": "FloodGuard AI",
+    "model_name": "Hist Gradient Boosting",
+    "task": "Flood vs Severe Flood classification among recorded flood events",
+    "target_column": "Flood Type",
+    "group_column": "GaugeID",
+    "numeric_features": [
+        "T1d",
+        "T2d",
+        "T3d",
+        "T4d",
+        "T5d",
+        "T6d",
+        "T7d",
+        "T8d",
+        "T9d",
+        "T10d",
+        "Drainage Area",
+        "Catchment Relief",
+        "Catchment Length",
+        "Drainage Density",
+        "Annual Precipitation",
+        "Population Density"
+    ],
+    "categorical_features": [
+        "Land cover",
+        "Soil type",
+        "lithology type"
+    ],
+    "classes": [
+        "Flood",
+        "Severe Flood"
+    ],
+    "test_metrics": {
+        "accuracy": 0.6789340101522843,
+        "balanced_accuracy": 0.6268059372505246,
+        "severe_flood_recall": 0.45126353790613716
+    },
+    "split": {
+        "method": "GroupShuffleSplit",
+        "test_size": 0.2,
+        "random_state": 42,
+        "training_rows": 3760,
+        "testing_rows": 788,
+        "training_stations": 124,
+        "testing_stations": 31
+    }
+}
