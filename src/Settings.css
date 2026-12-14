@@ -1,0 +1,140 @@
+
+.settings-page {
+  width: 100%;
+  color: #e2e8f0;
+}
+
+.settings-heading {
+  margin-bottom: 28px;
+}
+
+.settings-heading h1 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.settings-heading p {
+  color: #94a3b8;
+}
+
+.settings-card {
+  background: #111e32;
+  border: 1px solid #24344b;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.settings-section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.settings-section-title svg {
+  color: #22d3ee;
+}
+
+.settings-section-title h2 {
+  font-size: 18px;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px 0;
+  border-top: 1px solid #24344b;
+}
+
+.setting-row h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.setting-row p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.setting-row input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #06b6d4;
+  cursor: pointer;
+}
+
+.settings-card > label {
+  display: block;
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 18px 0 10px;
+}
+
+.settings-card select {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px;
+  background: #0b1729;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  outline: none;
+}
+
+.threshold-label {
+  margin-top: 25px !important;
+}
+
+.threshold-slider {
+  width: 100%;
+  max-width: 350px;
+  accent-color: #06b6d4;
+  cursor: pointer;
+}
+
+.system-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 13px 0;
+  border-top: 1px solid #24344b;
+  font-size: 14px;
+}
+
+.system-info span {
+  color: #94a3b8;
+}
+
+.system-info strong {
+  color: #e2e8f0;
+}
+
+.save-settings {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 20px;
+  background: #0891b2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-settings:hover {
+  background: #0e7490;
+}
+
+@media (max-width: 700px) {
+  .settings-card {
+    padding: 17px;
+  }
+
+  .system-info {
+    font-size: 12px;
+  }
+}
