@@ -39,7 +39,7 @@ function App() {
 
   // Fetch historical dataset
   useEffect(() => {
-    fetch("http://127.0.0.1:5000/api/map-data")
+    fetch("https://floodguard-ai-api.onrender.com/api/map-data")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Backend connection failed");
@@ -135,7 +135,7 @@ const maxRainfallCount = Math.max(
       setPrediction(null);
 
       const sampleResponse = await fetch(
-        "http://127.0.0.1:5000/api/sample"
+        "https://floodguard-ai-api.onrender.com/api/sample"
       );
 
       if (!sampleResponse.ok) {
@@ -145,7 +145,7 @@ const maxRainfallCount = Math.max(
       const sampleData = await sampleResponse.json();
 
       const response = await fetch(
-        "http://127.0.0.1:5000/api/predict",
+        "https://floodguard-ai-api.onrender.com/api/predict",
         {
           method: "POST",
           headers: {

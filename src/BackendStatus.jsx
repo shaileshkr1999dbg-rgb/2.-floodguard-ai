@@ -5,7 +5,7 @@ function BackendStatus() {
   const [status, setStatus] = useState("Checking...");
 
   useEffect(() => {
-    fetch("http://127.0.0.1:5000/api/health")
+    fetch("https://floodguard-ai-api.onrender.com/api/health")
       .then((response) => response.json())
       .then((data) => {
         setStatus(data.status);

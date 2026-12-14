@@ -17,7 +17,7 @@ function RiskAnalysis() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://127.0.0.1:5000/api/map-data")
+    fetch("https://floodguard-ai-api.onrender.com/api/map-data")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Unable to connect to backend");
